@@ -101,3 +101,7 @@ Saved notes and the search index are different stores. `file_task_note` appends 
 - A second turn on the same thread still containing the first user message.
 - An email address in the user message being redacted.
 - A bad tool argument coming back as a tool message instead of crashing the run.
+
+## License
+
+Civic Agent is released into the public domain under [The Unlicense](LICENSE).
